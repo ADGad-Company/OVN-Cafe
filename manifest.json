@@ -1,0 +1,27 @@
+{
+  "name": "OVN Bakery & Café",
+  "short_name": "OVN Café",
+  "description": "منيو OVN Bakery & Café التفاعلي — يتكيف تلقائياً مع المناسبات والأعياد ويعمل كتطبيق.",
+  "start_url": "./ovn_seasonal_app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#faf6f0",
+  "theme_color": "#b86b3e",
+  "icons": [
+    {
+      "src": "ovn_icon_192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "ovn_icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
